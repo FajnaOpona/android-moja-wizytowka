@@ -49,7 +49,8 @@ fun Szkola(name: String, klasa: String,opis: String, modifier: Modifier = Modifi
             fontSize = 15.sp
         )
         Text(
-            text = "$opis"
+            text = "$opis",
+            color = Color.Red
         )
     }
 }
